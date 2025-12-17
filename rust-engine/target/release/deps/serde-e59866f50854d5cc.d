@@ -1,0 +1,14 @@
+/home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/deps/serde-e59866f50854d5cc.d: /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/build/serde-ded2ce24cebc58ef/out/private.rs
+
+/home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/deps/libserde-e59866f50854d5cc.rlib: /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/build/serde-ded2ce24cebc58ef/out/private.rs
+
+/home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/deps/libserde-e59866f50854d5cc.rmeta: /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/build/serde-ded2ce24cebc58ef/out/private.rs
+
+/home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/bobaigwa/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/build/serde-ded2ce24cebc58ef/out/private.rs:
+
+# env-dep:OUT_DIR=/home/bobaigwa/Desktop/Expert-Advisor/mt5-rust-ea/rust-engine/target/release/build/serde-ded2ce24cebc58ef/out
